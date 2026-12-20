@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Samar-M3/LeetCode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/Samar-M3/LeetCode/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/Samar-M3/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
+| [1929-concatenation-of-array](https://github.com/Samar-M3/LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -128,4 +129,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/Samar-M3/LeetCode/tree/main/0100-same-tree/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1929-concatenation-of-array](https://github.com/Samar-M3/LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
 <!---LeetCode Topics End-->
