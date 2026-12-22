@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Samar-M3/LeetCode/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/Samar-M3/LeetCode/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/Samar-M3/LeetCode/tree/main/0070-climbing-stairs/) | Easy |
+| [1486-xor-operation-in-an-array](https://github.com/Samar-M3/LeetCode/tree/main/1486-xor-operation-in-an-array/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -143,4 +144,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1672-richest-customer-wealth](https://github.com/Samar-M3/LeetCode/tree/main/1672-richest-customer-wealth/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1486-xor-operation-in-an-array](https://github.com/Samar-M3/LeetCode/tree/main/1486-xor-operation-in-an-array/) | Easy |
 <!---LeetCode Topics End-->
