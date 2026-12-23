@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Samar-M3/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Samar-M3/LeetCode/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Samar-M3/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/Samar-M3/LeetCode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/Samar-M3/LeetCode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/Samar-M3/LeetCode/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Samar-M3/LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/Samar-M3/LeetCode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
