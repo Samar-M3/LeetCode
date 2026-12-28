@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Samar-M3/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Samar-M3/LeetCode/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Samar-M3/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [1678-goal-parser-interpretation](https://github.com/Samar-M3/LeetCode/tree/main/1678-goal-parser-interpretation/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/Samar-M3/LeetCode/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Samar-M3/LeetCode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 ## Array
