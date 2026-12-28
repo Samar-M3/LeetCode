@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Samar-M3/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [1678-goal-parser-interpretation](https://github.com/Samar-M3/LeetCode/tree/main/1678-goal-parser-interpretation/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/Samar-M3/LeetCode/tree/main/1773-count-items-matching-a-rule/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Samar-M3/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Samar-M3/LeetCode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/Samar-M3/LeetCode/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/Samar-M3/LeetCode/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Samar-M3/LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Samar-M3/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Samar-M3/LeetCode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [1389-create-target-array-in-the-given-order](https://github.com/Samar-M3/LeetCode/tree/main/1389-create-target-array-in-the-given-order/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Samar-M3/LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Samar-M3/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
