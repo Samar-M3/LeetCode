@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Samar-M3/LeetCode/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/Samar-M3/LeetCode/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/Samar-M3/LeetCode/tree/main/1512-number-of-good-pairs/) | Easy |
+| [2119-a-number-after-a-double-reversal](https://github.com/Samar-M3/LeetCode/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
