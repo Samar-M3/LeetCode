@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/Samar-M3/LeetCode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/Samar-M3/LeetCode/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1816-truncate-sentence](https://github.com/Samar-M3/LeetCode/tree/main/1816-truncate-sentence/) | Easy |
+| [1920-build-array-from-permutation](https://github.com/Samar-M3/LeetCode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Samar-M3/LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Samar-M3/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Samar-M3/LeetCode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1389-create-target-array-in-the-given-order](https://github.com/Samar-M3/LeetCode/tree/main/1389-create-target-array-in-the-given-order/) | Easy |
+| [1920-build-array-from-permutation](https://github.com/Samar-M3/LeetCode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Samar-M3/LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Samar-M3/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 ## Prefix Sum
